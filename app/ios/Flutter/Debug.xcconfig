@@ -1,0 +1,10 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"
+#include "Generated.xcconfig"
+// Google Maps key (gitignored). Optional include so CI without the secret
+// still builds — the map just renders blank there.
+#include? "Maps.xcconfig"
+
+// The Runner has an Objective-C bridging header; emitting a Swift module
+// interface alongside it is unsupported. Library evolution is never needed for
+// an app target, so keep it off.
+BUILD_LIBRARY_FOR_DISTRIBUTION = NO

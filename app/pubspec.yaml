@@ -1,0 +1,177 @@
+name: hometown_workforce
+description: "Hometown Workforce — the pocket toolkit for solo home-service pros."
+publish_to: 'none'
+version: 1.7.1+286
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Not used directly: pdf and printing pull it in. image 4.11.0 calls
+  # ZLibDecoder.decodeLazy, which archive 4.0.9 does not have, and the app no
+  # longer compiles. pubspec.lock is not tracked, so every fresh resolve
+  # (Codemagic, a new worktree) picked 4.11.0 from 14 October on. 1.4.31 was
+  # built on 4.10.1.
+  image: ">=4.10.1 <4.11.0"
+
+  # State management + code generation
+  flutter_riverpod: ^3.3.1
+  riverpod_annotation: ^4.0.2
+
+  # Routing
+  go_router: ^17.2.0
+
+  # Models / serialization
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.11.0
+
+  # Local persistence — relational (business data)
+  # Pinned to 2.31.x: drift_dev 2.32+ needs analyzer >=10 which conflicts
+  # with riverpod_generator 4.0.3 (analyzer ^9) under the current SDK.
+  drift: ^2.31.0
+  sqlite3_flutter_libs: ^0.5.42
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+  # Local persistence — key/value (settings, cache, session)
+  hive_ce: ^2.19.3
+  hive_ce_flutter: ^2.3.4
+  flutter_secure_storage: ^10.0.0
+
+  # Network
+  dio: ^5.9.2
+  connectivity_plus: ^7.1.1
+
+  # Auth
+  google_sign_in: ^7.2.0
+  sign_in_with_apple: ^8.1.0
+  local_auth: ^3.0.1
+
+  # In-app purchases
+  purchases_flutter: ^10.4.1
+
+  # Firebase + notifications
+  firebase_core: ^3.13.0
+  firebase_messaging: ^15.2.4
+  firebase_crashlytics: ^4.3.10
+  awesome_notifications: ^0.11.0
+
+  # UI / animation / icons
+  phosphor_flutter: ^2.1.0
+  flutter_animate: ^4.5.2
+  # Reveal-button + full-swipe actions on the inbox job cards (mark done /
+  # reschedule / archive), the iOS-Mail interaction pattern.
+  flutter_slidable: ^4.0.0
+  skeletonizer: ^2.1.3
+
+  # Media (offline core: photos, receipt OCR)
+  image_picker: ^1.2.2
+  camera: ^0.12.0+1
+  google_mlkit_text_recognition: ^0.15.0
+  # Social video: in-feed playback + on-device compression before upload
+  video_player: ^2.9.2
+  video_compress: ^3.1.4
+
+  # Utils
+  intl: ^0.20.2
+  uuid: ^4.5.3
+  package_info_plus: ^10.1.0
+  url_launcher: ^6.3.1
+  share_plus: ^13.1.0
+  qr_flutter: ^4.1.0
+  crypto: ^3.0.6
+  in_app_review: ^2.0.12
+  quick_actions: ^1.1.0
+  app_links: ^7.0.0
+  geolocator: ^14.0.3
+  # Uber-style interactive live tracking: real Google Map with pan/zoom,
+  # animated markers, a route polyline and a recenter button. The route
+  # polyline (encoded) comes from the backend Directions proxy.
+  google_maps_flutter: ^2.9.0
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  cached_network_image: ^3.4.1
+  flutter_timezone: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # End-to-end smoke test that runs on a device/emulator (catches boot,
+  # bootstrap and DB-migration crashes unit/widget tests can't see). Runs in CI.
+  integration_test:
+    sdk: flutter
+
+  # Branded native launch splash (gradient + logo, Android 12 splash API)
+  flutter_native_splash: ^2.4.4
+
+  # Code generation
+  build_runner: ^2.13.1
+  riverpod_generator: ^4.0.3
+  freezed: ^3.2.5
+  json_serializable: ^6.13.0
+  drift_dev: ^2.31.0
+
+  # Lints
+  very_good_analysis: ^10.2.0
+  # custom_lint + riverpod_lint temporarily omitted: their analyzer ^8 pin
+  # conflicts with freezed 3.2.5 (analyzer >=9). Re-add once aligned.
+
+  # Testing
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/images/onboarding/
+    - assets/animations/
+
+  fonts:
+    - family: Geist
+      fonts:
+        - asset: assets/fonts/Geist-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Geist-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Geist-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Geist-Bold.ttf
+          weight: 700
+    - family: GeneralSans
+      fonts:
+        - asset: assets/fonts/GeneralSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/GeneralSans-Semibold.ttf
+          weight: 600
+        - asset: assets/fonts/GeneralSans-Bold.ttf
+          weight: 700
+    - family: GeistMono
+      fonts:
+        - asset: assets/fonts/GeistMono-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/GeistMono-Medium.ttf
+          weight: 500
+
+# Native launch window: a plain brand-ink screen with NO logo, shown only for
+# the brief moment Android needs before the Flutter engine is up. The animated
+# Dart splash (logo + wordmark fading in on the same #0A0A0B) takes over
+# seamlessly, so the user sees ONE splash, not a static icon then an animated
+# one. Regenerate after edits:  dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#0A0A0B"
+  android_12:
+    color: "#0A0A0B"
+  android: true
+  ios: true
+  fullscreen: false

@@ -1,0 +1,2252 @@
+{
+  "@@locale": "en",
+  "appName": "Hometown Workforce",
+  "@appName": {
+    "description": "The application name"
+  },
+  "threadAcceptTimeGeneric": "Yes, that works.",
+  "threadAcceptTimeAt": "Yes, {time} works for me.",
+  "@threadAcceptTimeAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "invoicePdfColDescription": "Description",
+  "invoicePdfColQty": "Qty",
+  "invoicePdfColUnit": "Unit",
+  "invoicePdfColAmount": "Amount",
+  "discoverBookPrompt": "I want to book: {service}",
+  "@discoverBookPrompt": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "contractorBookPrompt": "I want to book {name} for a service",
+  "@contractorBookPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "searchSeedHelpWith": "I need help with {category}",
+  "@searchSeedHelpWith": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "navToday": "Today",
+  "navMessages": "Messages",
+  "navSocial": "Social",
+  "navHome": "Home",
+  "navSearch": "Search",
+  "navSchedule": "Schedule",
+  "navProjects": "Projects",
+  "commonContinue": "Continue",
+  "commonCancel": "Cancel",
+  "calendarPersonalEvent": "Personal",
+  "calendarPersonalTitle": "Personal appointment",
+  "calendarPersonalHint": "Dentist, kid's game, lunch...",
+  "calendarAddPersonal": "Add to calendar",
+  "calendarBlockTimeOff": "Block this time off",
+  "calendarPersonalAdded": "Added to your calendar",
+  "calendarPersonalRemoved": "Removed",
+  "calendarLegendActive": "Booked",
+  "calendarLegendDone": "Done",
+  "calendarLegendPersonal": "Personal",
+  "calendarLegendUnavailable": "Unavailable",
+  "prospectsTitle": "Find contractors",
+  "prospectsFind": "Search",
+  "prospectsMyList": "My list",
+  "prospectsTrade": "Trade",
+  "prospectsTradeHint": "Roofer, plumber...",
+  "prospectsWhere": "City or ZIP",
+  "prospectsWhereHint": "39501",
+  "prospectsSearch": "Search",
+  "prospectsIntroTitle": "Find pros near you",
+  "prospectsIntroBody": "Search a trade and a place to see local businesses, then work the list: who you called, who said yes, who said no.",
+  "prospectsNoResults": "Nothing found there",
+  "prospectsNoResultsBody": "Try a different trade or a nearby city.",
+  "prospectsAll": "All",
+  "prospectsEmptyTitle": "Your list is empty",
+  "prospectsEmptyBody": "Save businesses from a search and they show up here.",
+  "prospectSaved": "Added to your list",
+  "prospectOnList": "On your list",
+  "prospectAddToList": "Add",
+  "prospectAddNote": "Add a note",
+  "prospectNoteLabel": "Note",
+  "prospectNoteHint": "Left a voicemail, call back Tuesday...",
+  "prospectWebsite": "Website",
+  "prospectAlreadyKnown": "Already a contact",
+  "prospectStatusToContact": "To contact",
+  "prospectStatusContacted": "Contacted",
+  "prospectStatusYes": "Said yes",
+  "prospectStatusNo": "Said no",
+  "commonSave": "Save",
+  "commonShow": "Show",
+  "commonHide": "Hide",
+  "fieldRequired": "Required",
+  "fieldInvalidEmail": "Enter a valid email",
+  "fieldInvalidPhone": "Enter a valid phone number",
+  "fieldMustBePositive": "Enter an amount greater than 0",
+  "fieldPriceRange": "High must be more than low",
+  "fieldTooShort": "Too short",
+  "commonNext": "Next",
+  "commonBack": "Back",
+  "commonRetry": "Retry",
+  "commonDone": "Done",
+  "commonSkip": "Skip for now",
+  "commonClose": "Close",
+  "notifPermissionOffBanner": "Notifications are off. You won't hear about new jobs or replies.",
+  "notifPermissionOffAction": "Turn on",
+  "offlineBanner": "Offline. Changes will sync when you reconnect.",
+  "@offlineBanner": {
+    "description": "Shown at the top of any screen while offline"
+  },
+  "syncQueued": "Queued. Will send when you reconnect.",
+  "syncSynced": "All changes saved",
+  "syncSheetTitlePending": "Saving your changes",
+  "syncSheetBodySynced": "Everything is backed up to the cloud. You can work offline, and changes sync on their own when you're back online.",
+  "syncSheetBodyPending": "You have {count} change(s) waiting to upload. They'll sync automatically, or you can sync now.",
+  "@syncSheetBodyPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncSheetSyncNow": "Sync now",
+  "syncSheetTitleFailed": "Some changes need attention",
+  "syncSheetBodyFailed": "{count} change(s) couldn't reach the cloud. They're kept on this phone. Retry to send them again.",
+  "@syncSheetBodyFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncSheetRetryFailed": "Retry failed changes",
+  "syncFailed": "{count} failed",
+  "@syncFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncPending": "{count} pending",
+  "@syncPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingTitle": "The pocket toolkit for home services.",
+  "onboardingSubtitle": "Quote with a photo. Manage clients offline. Get more jobs.",
+  "onboardingGetStarted": "Get started",
+  "availabilityTitle": "Availability",
+  "availabilitySubtitle": "Set the days and hours you work. Customers can only book inside these.",
+  "availabilityWorkDays": "Work days",
+  "availabilityHours": "Work hours",
+  "availabilityAddHours": "Add hours",
+  "availabilityVacation": "Days off",
+  "availabilityAddVacation": "Add a day off",
+  "availabilityNoVacation": "No days off scheduled",
+  "availabilitySaved": "Availability saved",
+  "availabilityOutsideHours": "Off hours",
+  "availabilityWeekly": "Weekly hours",
+  "availabilityWeeklyHint": "Tap a day to set its hours. Each day can be different.",
+  "availabilityDayOff": "Off",
+  "availabilityAddRange": "Add a time range",
+  "availabilityTimeOff": "Time off",
+  "availabilityTimeOffHint": "Block specific dates or hours without taking the whole day off.",
+  "availabilityAddTimeOff": "Block time off",
+  "availabilityAllDay": "All day",
+  "availabilityNoTimeOff": "No time blocked off",
+  "availabilityCopyToAll": "Copy to all work days",
+  "availabilityVacationHint": "Block whole days off, like a trip from one date to another.",
+  "availabilityAddVacationRange": "Add days off",
+  "availabilityVacationRange": "{from} – {to}",
+  "@availabilityVacationRange": {
+    "placeholders": {
+      "from": {},
+      "to": {}
+    }
+  },
+  "availabilityHoursSummary": "{count, plural, =0{Off} =1{1 time range} other{{count} time ranges}}",
+  "@availabilityHoursSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarMonth": "Month",
+  "calendarWeek": "Week",
+  "calendarDay": "Day",
+  "availabilityFrom": "From",
+  "availabilityTo": "To",
+  "availabilitySetupTitle": "Set your availability",
+  "availabilitySetupBody": "Tell customers when you work so bookings land at the right times.",
+  "availabilitySetupCta": "Set it up",
+  "dayMon": "Mon",
+  "dayTue": "Tue",
+  "dayWed": "Wed",
+  "dayThu": "Thu",
+  "dayFri": "Fri",
+  "daySat": "Sat",
+  "daySun": "Sun",
+  "onboardingAddTrade": "Add another trade",
+  "onboardingTradeHint": "e.g. Pressure washing",
+  "commonAdd": "Add",
+  "tourSeeFeatures": "See what it does",
+  "tourSkip": "Skip",
+  "tourNext": "Next",
+  "tourStart": "Let's go",
+  "tourPhotoTitle": "Estimate from a photo",
+  "tourPhotoBody": "Snap a job, get a labor estimate and a priced material list in seconds.",
+  "tourSmsTitle": "Texts customers for you",
+  "tourSmsBody": "Your business line replies to customers automatically, books jobs, and keeps every conversation in one inbox.",
+  "tourMaterialsTitle": "Live material pricing",
+  "tourMaterialsBody": "Real prices from local suppliers, added to your quote with your markup applied.",
+  "tourScheduleTitle": "Your week, organized",
+  "tourScheduleBody": "A smart calendar that fills itself, with reminders and on-my-way alerts.",
+  "tourProMessengerTitle": "It's a messenger that runs your business",
+  "tourProMessengerBody": "It looks like the texting app you already use, but every conversation becomes an organized job and customer. Your whole book of business in one familiar inbox, with no data entry.",
+  "tourProScheduleTitle": "Your hours, your rate",
+  "tourProScheduleBody": "Set the days you work and what you charge once. After that, jobs book themselves inside your rules and never outside them.",
+  "tourProTextToJobTitle": "A text becomes a priced job",
+  "tourProTextToJobBody": "Paste a customer's message and it fills in the service, name, address, phone and date. Then it suggests a fair price and can build a full quote with materials. The job lands on your calendar while you're still on the ladder.",
+  "tourProBusinessLineTitle": "Your own business line",
+  "tourProBusinessLineBody": "Get a real phone number customers can text. It answers like you, follows up and books the job, even while you work. Jump in anytime and it steps aside.",
+  "tourProEstimateTitle": "Photo to quote, quote to invoice",
+  "tourProEstimateBody": "Snap the job for an organized material list with live store prices, labor and a fair AI price. The customer sees one clean total; turn the quote into an invoice in a tap. Jobs, quotes, invoices and customers all stay linked.",
+  "tourProReferTitle": "Pass jobs to a nearby pro",
+  "tourProReferBody": "Can't take a job? Hand it to a trusted pro in your area with one tap. You're part of a local crew that has each other's back, not going it alone.",
+  "tourConsumerEstimateTitle": "Snap it, get a price",
+  "tourConsumerEstimateBody": "Send a photo or a few words about what you need and get a fair estimate back, plus times you can actually pick from. No phone tag, no waiting on callbacks.",
+  "tourConsumerBrowseTitle": "See it done, book it",
+  "tourConsumerBrowseBody": "Browse real before-and-after work from pros near you, point at one and say 'this is what I want', and book it in a single tap.",
+  "referJobAction": "Refer this job",
+  "referJobSearchHint": "Search any pro on Hometown by name",
+  "referJobSearchNone": "No pro by that name yet.",
+  "referJobFavorite": "Add to favorites",
+  "referJobUnfavorite": "Remove from favorites",
+  "referJobTitle": "Refer to a nearby pro",
+  "referJobSubtitle": "Can't take it? Hand it to a trusted pro in your area.",
+  "referJobButton": "Refer job",
+  "referJobEmpty": "No pros signed up near you yet.",
+  "referToStaff": "Have the Hometown team find someone",
+  "@referToStaff": {
+    "description": "Hands the job to staff to place by hand, for areas where no pro has signed up. Jason asked for this: the app listed nearby pros and, where there were none, the screen that exists to pass a job on was a dead end."
+  },
+  "referToStaffDone": "Sent. The team will find someone and get back to you.",
+  "referJobDone": "Referred to {name}.",
+  "@referJobDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "referJobRating": "{rating}★",
+  "@referJobRating": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "discoverTitle": "Before & after",
+  "discoverSubtitle": "Real work from pros near you and across the country.",
+  "discoverAllCategories": "All categories",
+  "discoverScopeNational": "Nationwide",
+  "discoverScopeLocal": "Near me",
+  "discoverBefore": "Before",
+  "discoverAfter": "After",
+  "discoverBookNow": "Book now",
+  "discoverEmpty": "No before & after work here yet. Try another category or switch to nationwide.",
+  "discoverBookingStarted": "Booking started. Pick a time in chat.",
+  "discoverDragToCompare": "Drag to compare",
+  "discoverGallery": "Gallery",
+  "discoverViewPro": "View pro",
+  "discoverPhotoCount": "{index} of {total}",
+  "@discoverPhotoCount": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "discoverByPro": "by {name}",
+  "@discoverByPro": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingAvailabilityTitle": "Set your availability",
+  "onboardingAvailabilityBody": "Tell customers when you work so bookings land at the right times. You can change this anytime.",
+  "onboardingAvailabilitySet": "Set my hours",
+  "onboardingAvailabilityDone": "Hours saved",
+  "onboardingSkipForNow": "Skip for now",
+  "onboardingHaveAccount": "I already have an account",
+  "onboardingRoleQuestion": "What brings you here?",
+  "onboardingRoleContractor": "I work in home services",
+  "onboardingRoleContractorSub": "Plumbing, cleaning, lawn care, and more",
+  "onboardingRoleConsumer": "I want to hire someone",
+  "onboardingRoleConsumerSub": "Find a verified pro near you",
+  "onboardingSwitchLater": "You can switch later.",
+  "onboardingHourlyTitle": "What do you charge?",
+  "onboardingHourlySub": "This powers labor cost in your estimates. Change it any time.",
+  "onboardingHourlyPerHour": "per hour",
+  "onboardingFinishTitle": "You're set up.",
+  "onboardingFinishSub": "Everything saves on this phone. Sign in any time to sync across devices.",
+  "onboardingOpenApp": "Open the app",
+  "onboardingValuePhoto": "Quote with a photo in seconds",
+  "onboardingValueOffline": "Works offline, no account needed",
+  "onboardingValueScheduling": "Smart scheduling that fills your calendar",
+  "dashGreeting": "Hello, {name}",
+  "@dashGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "dashHelloThere": "Hello there",
+  "dashQuickActions": "Quick actions",
+  "dashSendText": "Send a text",
+  "qaSendText": "Send text",
+  "welcomeActionsTitle": "Let's finish setting up",
+  "welcomeActionsSubtitle": "A couple quick things so customers can find and book you.",
+  "welcomeActionsDoNow": "Do it now",
+  "welcomeActionsRemindLater": "Remind me later",
+  "welcomeActionsNotNow": "Not now",
+  "pendingVerificationTitle": "Get approved",
+  "pendingVerificationBody": "Verify your account so customers can hire you and pros can send you work.",
+  "pendingProfileTitle": "Finish your profile",
+  "pendingProfileBody": "Add the missing details so your profile is public and you can get paid.",
+  "pendingAvailabilityTitle": "Set your availability",
+  "pendingAvailabilityBody": "Tell us the days and hours you work so customers can book the right time.",
+  "dashTextToJobTitle": "Turn a message into a job",
+  "dashTextToJobHint": "Paste a customer's text and the job and price fill themselves.",
+  "dashTextToJobCta": "Create job",
+  "dashFinishSetup": "Finish setting up",
+  "dashWeekAhead": "Week ahead",
+  "dashThisWeek": "This week",
+  "dashNearYou": "Near you",
+  "dashSignInToSync": "Sign in to sync across devices",
+  "dashFocusTitle": "Today's focus",
+  "dashHeroEstimated": "Estimated pipeline",
+  "dashHeroJobsToday": "Jobs today",
+  "dashHeroJobsUpcoming": "Upcoming jobs",
+  "dashHeroApproved": "Approved",
+  "dashHeroApprovedJobs": "{count, plural, =0{No jobs scheduled} =1{1 job scheduled} other{{count} jobs scheduled}}",
+  "@dashHeroApprovedJobs": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashHeroPending": "Pending",
+  "dashHeroPendingJobs": "{count, plural, =0{Nothing waiting} =1{1 waiting on a date} other{{count} waiting on a date}}",
+  "@dashHeroPendingJobs": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "qaNewJobLong": "New job",
+  "qaSendTextSub": "Message a customer",
+  "qaNewJobSub": "Log work + price it",
+  "qaMileageShort": "Mileage",
+  "dashHeroNext": "Next up",
+  "dashHeroNoNext": "All clear",
+  "dashHeroToCloseOut": "To close out",
+  "@dashHeroToCloseOut": {
+    "description": "Live line when nothing is upcoming but past-dated jobs are still open."
+  },
+  "dashHeroToCloseOutCount": "{count, plural, =1{1 job past its date} other{{count} jobs past their date}}",
+  "@dashHeroToCloseOutCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashHeroNoNextHint": "No jobs scheduled yet",
+  "dashHeroNow": "Right now",
+  "dashHeroNowHint": "Job in progress",
+  "dashHeroLater": "Later today",
+  "dashHeroDoneToday": "Done today",
+  "dashHeroDoneTodayCount": "{count, plural, =1{1 job finished today} other{{count} jobs finished today}}",
+  "@dashHeroDoneTodayCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashHeroAllDone": "Day's done",
+  "dashHeroAllDoneHint": "All of today's work is finished",
+  "dashHeroOverdue": "Past its time",
+  "dashFocusJobsToday": "{count, plural, =0{Nothing scheduled today} =1{1 job today} other{{count} jobs today}}",
+  "@dashFocusJobsToday": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashFocusEstimated": "{amount} estimated across upcoming work",
+  "@dashFocusEstimated": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "dashOpenJobs": "Open jobs",
+  "dashAllJobs": "All jobs",
+  "dashCompleteProfileTitle": "Finish your profile",
+  "completenessWhyFirstName": "Customers see your name on quotes, invoices and messages.",
+  "completenessWhyLastName": "Customers see your full name on quotes, invoices and messages.",
+  "completenessWhyPhone": "So customers can reach you and your business line can be set up.",
+  "completenessWhyServiceAddress": "Helps us show you for jobs near where you're based.",
+  "completenessWhyZipcode": "Sets your local phone number and shows you to nearby customers. Without it you get a non-local number and never appear in search.",
+  "completenessWhyBusinessName": "Customers can't find or hire you until your business has a name.",
+  "completenessWhyServiceArea": "Sets your local phone number and shows you to nearby customers. Without it you get a non-local number and never appear in search.",
+  "completenessWhyPrimarySpecialty": "Customers search by trade. Pick yours or they won't see you for those jobs.",
+  "completenessWhyVerification": "Get verified so customers can book you. Upload an ID to unlock public jobs.",
+  "qaSnap": "Snap",
+  "qaNewJob": "New job",
+  "qaTextToJob": "Text → Job",
+  "qaSchedule": "Schedule",
+  "qaQuote": "Quote",
+  "qaMarkDone": "Mark done",
+  "qaTrack": "Track",
+  "qaReceipt": "Receipt",
+  "qaTimer": "Timer",
+  "qaMileage": "Mileage",
+  "customersTitle": "Customers",
+  "customerDelete": "Delete customer",
+  "customerDeleteConfirmTitle": "Delete this customer?",
+  "customerDeleteConfirmBody": "This removes the customer and their local record. This can't be undone.",
+  "customerDeleted": "Customer deleted",
+  "customersEmpty": "No customers yet. Add your first one to start tracking jobs.",
+  "customersAdd": "Add customer",
+  "customerNew": "New customer",
+  "customerFirstName": "First name",
+  "customerLastName": "Last name",
+  "customerName": "Name",
+  "customerPhone": "Phone",
+  "customerEmail": "Email",
+  "customerAddress": "Address",
+  "customerNotes": "Notes",
+  "customerSaved": "Customer saved",
+  "customerCount": "{count, plural, =0{No customers} =1{1 customer} other{{count} customers}}",
+  "@customerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "jobsTitle": "Jobs",
+  "jobsEmpty": "No jobs yet. Create one to get started.",
+  "jobStatActive": "In progress",
+  "jobStatScheduled": "Scheduled",
+  "jobStatPipeline": "Pipeline",
+  "jobStatCompleted": "Completed",
+  "jobStep1": "Add a job from a lead, an estimate, or by hand.",
+  "jobStep2": "Schedule it and we'll put it on your calendar.",
+  "jobStep3": "Swipe to mark it done, then invoice in one tap.",
+  "sortScheduledSoon": "Scheduled: soonest",
+  "jobNew": "New job",
+  "jobService": "Service",
+  "jobServiceHint": "What's the work? e.g. Pool deep clean",
+  "jobPhotos": "Photos",
+  "showcaseTitle": "Show this work",
+  "showcaseBody": "Put it on our public page with the before and after, what you charged, and the state. No address, no customer name.",
+  "showcasePublish": "Show it",
+  "showcaseLive": "On the public page",
+  "showcaseLiveBody": "Anyone can see the photos, the price and the state. Nothing else.",
+  "showcaseWithdraw": "Take it down",
+  "showcaseWithdrawn": "Taken down.",
+  "showcasePublished": "It's on the public page.",
+  "showcaseView": "View",
+  "showcaseNeeds": "To show this job",
+  "jobAddPhotos": "Add",
+  "jobScheduledFor": "Scheduled for",
+  "driveNavigate": "Navigate",
+  "driveShowTime": "See drive time",
+  "jobTasks": "Punch list",
+  "jobTasksEmpty": "No tasks yet",
+  "taskAdd": "Add task",
+  "taskTitleHint": "What needs doing?",
+  "taskRoomHint": "Room",
+  "taskAddPhoto": "Add photo",
+  "taskAiFromText": "Paste a list",
+  "taskAiFromPhoto": "Scan a photo",
+  "punchListParsing": "Reading your list…",
+  "punchListFailed": "Couldn't read that list. Try again or add tasks by hand.",
+  "jobStatus": "Status",
+  "jobNotes": "Notes",
+  "jobNotesEmpty": "Add notes about this job",
+  "jobPriceLow": "Price low",
+  "jobPriceHigh": "Price high",
+  "jobSaved": "Job saved",
+  "jobContactName": "Contact",
+  "jobContactPhone": "Phone",
+  "jobPasteMessage": "Paste the customer's message",
+  "jobPasteHint": "e.g. \"Friday at 12pm, fix a roof leak at 1295 Warwick, call John 555-1234\"",
+  "jobAutofill": "Auto-fill from message",
+  "jobConvertFromMessage": "Turn into a job",
+  "msgCopy": "Copy",
+  "msgCopied": "Copied",
+  "msgReply": "Reply",
+  "msgForward": "Forward",
+  "msgDelete": "Delete",
+  "msgDeleted": "Message deleted",
+  "msgDeleteConfirm": "Delete this message?",
+  "msgForwardPick": "Forward to…",
+  "msgForwarded": "Forwarded",
+  "msgSelectMode": "Select messages",
+  "msgSelectedCount": "{count} selected",
+  "@msgSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "msgNewBelow": "{count, plural, =1{1 new message} other{{count} new messages}}",
+  "@msgNewBelow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "msgReplyingTo": "Replying to",
+  "chatDelete": "Delete chat",
+  "chatDeleteConfirm": "Delete this entire conversation? This can't be undone.",
+  "chatDeleted": "Conversation deleted",
+  "chatPin": "Pin",
+  "chatUnpin": "Unpin",
+  "chatMute": "Mute",
+  "chatUnmute": "Unmute",
+  "chatMarkRead": "Mark as read",
+  "chatMarkUnread": "Mark as unread",
+  "chatMore": "More",
+  "chatPhotos": "Photos",
+  "chatNoPhotos": "No photos in this conversation yet",
+  "actionShare": "Share",
+  "actionCancel": "Cancel",
+  "jobParsing": "Reading the message…",
+  "jobParseFilled": "Filled from the message. Review and save",
+  "jobParseNothing": "Couldn't find a job in that message",
+  "jobSuggestPrice": "Suggest price",
+  "jobGenerateQuote": "Quote + materials",
+  "jobPriceSuggested": "Suggested price. Adjust it if needed",
+  "jobPricingThinking": "Pricing…",
+  "jobMarkedDone": "Marked done",
+  "swipeDone": "Complete",
+  "swipeReschedule": "Reschedule",
+  "swipeArchive": "Archive",
+  "jobRescheduled": "Rescheduled",
+  "jobNoSchedule": "No date set",
+  "jobUpcomingCount": "{count, plural, =0{No upcoming jobs} =1{1 upcoming job} other{{count} upcoming jobs}}",
+  "@jobUpcomingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "jobPickCustomer": "Customer (optional)",
+  "jobNoCustomer": "No customer",
+  "jobEdit": "Edit job",
+  "jobDelete": "Delete job",
+  "jobDeleteConfirm": "Delete this job? This can't be undone.",
+  "jobLinkedCustomer": "Customer",
+  "jobLinkedEstimates": "Estimates",
+  "jobNoLinkedCustomer": "No customer linked",
+  "customerEdit": "Edit customer",
+  "customerMessage": "Message",
+  "customerLinkedJobs": "Jobs",
+  "customerCall": "Call",
+  "customerNotFound": "Customer not found",
+  "jobNotFound": "Job not found",
+  "magicLinkTitle": "Send the customer a link to upload photos",
+  "magicLinkGenerate": "Generate link",
+  "magicLinkGenerating": "Generating...",
+  "magicLinkCopy": "Copy",
+  "magicLinkCopied": "Link copied",
+  "magicLinkShare": "Share",
+  "magicLinkNoteHint": "What should they send? e.g. photos of the deck",
+  "magicLinkFailed": "Could not create the link. Try again.",
+  "estimatorTitle": "New estimate",
+  "estimatorTabPhoto": "Photo",
+  "estimatorTabText": "Describe",
+  "estimatorTabLink": "Magic link",
+  "estimatorAddPhotos": "Add photos",
+  "estimatorNoteHint": "Add a note (optional)",
+  "estimatorDescribeHint": "Describe the job, e.g. paint a 12x14 bedroom",
+  "estimatorAnalyze": "Get estimate",
+  "estimatorAnalyzing": "Analyzing...",
+  "estimatorConfidenceMedium": "Smart estimate",
+  "estimatorConfidenceLow": "Rough estimate. Review it carefully",
+  "estimatorClarifyTitle": "A few quick questions",
+  "estimatorSaveDraft": "Save draft",
+  "estimatorOfflineSaved": "Saved. We'll process the estimate when you're back online.",
+  "estimatorNoPhotos": "Add at least one photo first.",
+  "estimatesTitle": "Estimates",
+  "estimatesEmpty": "No estimates yet. Snap a photo to create your first quote.",
+  "estimateStatPipeline": "Pipeline",
+  "estimateStatWon": "Won",
+  "estimateStatWinRate": "Win rate",
+  "estimateStatCount": "Estimates",
+  "estimateStep1": "Snap a photo and get a drafted scope and a price range.",
+  "estimateStep2": "Tweak it, then send it to the customer.",
+  "estimateStep3": "Turn an accepted estimate into a job in one tap.",
+  "estimateStatusDraft": "Draft",
+  "estimateStatusSent": "Sent",
+  "estimateStatusAccepted": "Accepted",
+  "estimateStatusExpired": "Expired",
+  "estimateLabor": "Labor",
+  "estimateMaterials": "Materials",
+  "estimateMarkup": "Markup",
+  "estimateRange": "Estimate",
+  "estimateSend": "Send to client",
+  "estimateConvert": "Convert to job",
+  "estimateDelete": "Delete estimate",
+  "estimateSent": "Estimate sent",
+  "estimateSharePdf": "Share PDF",
+  "estimatePrint": "Print",
+  "estimateConverted": "Converted to a job",
+  "estimateNotFound": "Estimate not found",
+  "invoicesTitle": "Invoices",
+  "invoicesEmpty": "No invoices yet. Create one from a completed job.",
+  "invoiceNew": "New invoice",
+  "invoiceTotal": "Total",
+  "invoiceStatusDraft": "Draft",
+  "invoiceStatusSent": "Sent",
+  "invoiceStatusPaid": "Paid",
+  "invoiceStatusOverdue": "Overdue",
+  "invoiceSend": "Send to client",
+  "invoiceViewPdf": "View PDF",
+  "invoiceMarkPaid": "Mark paid",
+  "invoiceSent": "Invoice sent",
+  "invoicePaid": "Marked paid",
+  "invoiceAmount": "Amount",
+  "invoiceNotFound": "Invoice not found",
+  "receiptsTitle": "Receipts",
+  "receiptsEmpty": "No receipts yet. Snap one to track your expenses.",
+  "receiptStatMonth": "This month",
+  "receiptStatYear": "This year",
+  "receiptStatCount": "Receipts",
+  "receiptStatTopVendor": "Top vendor",
+  "receiptStep1": "Scan a receipt and we read the vendor and total for you.",
+  "receiptStep2": "Tag it to a job and a category.",
+  "receiptStep3": "Export a clean CSV at tax time.",
+  "receiptDetailTitle": "Receipt",
+  "receiptEdit": "Edit receipt",
+  "receiptEditTotal": "Total",
+  "receiptEditNotes": "Notes",
+  "receiptSaved": "Receipt updated",
+  "receiptCategory": "Category",
+  "receiptItems": "Items",
+  "receiptDeleteConfirmTitle": "Delete this receipt?",
+  "receiptDeleteConfirmBody": "This removes the receipt and its photo from your records.",
+  "receiptDeleted": "Receipt deleted",
+  "receiptViewPhoto": "View photo",
+  "receiptFromGallery": "Gallery",
+  "receiptReadingAi": "Reading the receipt…",
+  "expenseMaterials": "Materials",
+  "expenseTools": "Tools",
+  "expenseFuel": "Fuel",
+  "expenseEquipmentRental": "Equipment rental",
+  "expenseSubcontractor": "Subcontractor",
+  "expensePermits": "Permits & fees",
+  "expenseOffice": "Office",
+  "expenseMeals": "Meals",
+  "expenseOther": "Other",
+  "receiptCapture": "Scan a receipt",
+  "receiptVendor": "Vendor",
+  "receiptTotal": "Total",
+  "receiptScanning": "Reading the receipt...",
+  "receiptScanFailed": "Couldn't read that. Enter the details by hand.",
+  "receiptSave": "Save receipt",
+  "receiptDelete": "Delete receipt",
+  "receiptDate": "Date",
+  "receiptNotFound": "Receipt not found",
+  "mileageTitle": "Mileage",
+  "mileageEmpty": "No trips logged yet.",
+  "mileageStatDeduction": "Deduction (YTD)",
+  "mileageStatYearMiles": "Miles this year",
+  "mileageStatTrips": "Trips",
+  "mileageStatAvg": "Avg trip",
+  "mileageStep1": "Log a trip, or start one to track it live.",
+  "mileageStep2": "Add the purpose so it's IRS-ready at tax time.",
+  "mileageStep3": "We total your deductible miles automatically.",
+  "mileageDeductionLabel": "Deduction",
+  "mileageDuration": "Duration",
+  "mileagePurpose": "Purpose",
+  "mileagePurposeHint": "e.g. Drive to job site, supply run",
+  "mileageDate": "Date",
+  "mileageDetailTitle": "Trip",
+  "mileageRouteLabel": "Route",
+  "mileageDeleteConfirmTitle": "Delete this trip?",
+  "mileageDeleteConfirmBody": "This removes the trip and its deduction from your log.",
+  "mileageDeleted": "Trip deleted",
+  "mileageStart": "Start trip",
+  "mileageEnd": "End trip",
+  "mileageMiles": "Miles",
+  "mileageNew": "Log a trip",
+  "mileageTripOpen": "Trip in progress",
+  "mileageNotes": "Notes",
+  "mileageSave": "Save trip",
+  "mileageStarted": "Started",
+  "mileageEnded": "Ended",
+  "messengerTitle": "Messages",
+  "messengerNewSms": "New message",
+  "messengerCompose": "Compose",
+  "newSmsToLabel": "To",
+  "newSmsToHint": "Name or phone number",
+  "newSmsSearchCustomer": "Search customers",
+  "newSmsCustomerNoPhone": "This customer has no phone number yet. Add one first.",
+  "newSmsMessageHint": "Message",
+  "newSmsIntroWithBusiness": "{name} with {business}. Please reply with your name, service address, a short description of the work, and any related pictures.",
+  "@newSmsIntroWithBusiness": {
+    "placeholders": {
+      "name": {},
+      "business": {}
+    }
+  },
+  "newSmsIntroName": "{name} here. Please reply with your name, service address, a short description of the work, and any related pictures.",
+  "@newSmsIntroName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "newSmsIntroGeneric": "Hi! Please reply with your name, service address, a short description of the work, and any related pictures.",
+  "newSmsSend": "Send text",
+  "newSmsNoBusinessLine": "Set up your business line first to text customers.",
+  "threadsEmpty": "No conversations yet. New customer messages show up here.",
+  "threadFilterAll": "All",
+  "threadFilterUnread": "Unread",
+  "threadFilterAi": "Auto",
+  "threadAiActive": "AI is replying",
+  "threadAiPaused": "Manual",
+  "threadTakeOver": "Take over",
+  "threadAiOn": "Turn AI On",
+  "threadAiOff": "Turn AI Off",
+  "threadAiPausedByReply": "You replied, so the AI paused in this chat. Tap \"Turn AI On\" when you want it to answer again.",
+  "threadForceBook": "Force Booking",
+  "threadForceBookTip": "Build the job from this conversation",
+  "threadForceBookReading": "Reading the conversation...",
+  "threadForceBookNothing": "Not enough in this conversation yet. Add the service, the address or a time and try again.",
+  "threadForceBookTitle": "Force Booking",
+  "threadLetAi": "Let it auto-reply",
+  "threadViewJob": "View job",
+  "threadJobsCount": "{current} of {total} jobs",
+  "@threadJobsCount": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "threadSwipeJobs": "Swipe",
+  "threadJobDone": "Done",
+  "threadProvider": "Provider",
+  "threadInputHint": "Type a message",
+  "threadAttachPhoto": "Attach a photo",
+  "threadAssist": "Suggest a reply",
+  "threadAssistIntro": "Thanks for reaching out! Here are my next openings:",
+  "threadAssistOutro": "Let me know which works and I'll send a price.",
+  "threadAssistNoSlots": "Thanks for reaching out! Let me check my schedule and get right back to you with times and a price.",
+  "threadAssistReady": "Reply drafted. Review and send",
+  "threadWelcomeTitle": "Say hello to {name}",
+  "@threadWelcomeTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "threadWelcomeBody": "This is the start of your conversation. Keep it friendly and professional.",
+  "threadGreetingHi": "Hi! 👋",
+  "threadGreetingAvailability": "Hi! Do you have availability this week?",
+  "threadGreetingQuote": "Hi! Could you share a quote?",
+  "threadEmpty": "Start the conversation.",
+  "threadNotFound": "Conversation not found",
+  "threadAskAi": "Ask AI",
+  "@threadAskAi": {
+    "description": "Composer button, shown while messages go to the CUSTOMER. The label is the ACTION: tapping switches to talking privately with the assistant."
+  },
+  "threadTextCustomer": "Text customer",
+  "@threadTextCustomer": {
+    "description": "Composer button, shown while messages go to the ASSISTANT. The label is the ACTION: tapping switches back to texting the customer."
+  },
+  "threadPrivateBanner": "Only you. The customer won't see this.",
+  "@threadPrivateBanner": {
+    "description": "Persistent strip above the composer while private mode is armed. A hint disappears on the first keystroke, so this carries the warning instead."
+  },
+  "threadPrivateHint": "Tell the assistant what to do…",
+  "threadPrivateBadge": "Only you",
+  "referralInboxTitle": "{count, plural, =1{A pro passed you a job} other{{count} pros passed you jobs}}",
+  "@referralInboxTitle": {
+    "description": "Header of the incoming job referrals card on the contractor home screen.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "referralAccept": "Take it",
+  "referralDecline": "Pass",
+  "referralAccepted": "It's yours. The job moved to your calendar.",
+  "referralDeclined": "Passed. They can offer it to someone else.",
+  "feedTitle": "Real work",
+  "@feedTitle": {
+    "description": "Title of the feed screen. Deliberately not \"neighborhood\": the feed is national and always was, every post is visible everywhere in the country."
+  },
+  "feedEmptyTitle": "No work posted yet",
+  "feedEmptyBody": "Before-and-after jobs from pros around the country show up here.",
+  "feedBookThis": "Book this",
+  "feedBookAgain": "Book again",
+  "feedYourPost": "Your post",
+  "profileFollow": "Follow",
+  "profileFollowing": "Following",
+  "profileConnect": "Connect",
+  "profileConnectPending": "Requested",
+  "profileBlock": "Block",
+  "profileUnblock": "Unblock",
+  "profileReport": "Report",
+  "profileFollowersLabel": "Followers",
+  "profileFollowingLabel": "Following",
+  "profileFollowersCount": "{count} followers",
+  "@profileFollowersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileFollowingCount": "{count} following",
+  "@profileFollowingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileConnectSent": "Connection request sent",
+  "profileBlocked": "User blocked",
+  "profileAvailableForCollab": "Open to collaborate",
+  "profileYearsExperience": "{years} yrs experience",
+  "@profileYearsExperience": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "connectionsTitle": "Connections",
+  "connectionsTabAll": "Connections",
+  "connectionsTabRequests": "Requests",
+  "connectionsAccept": "Accept",
+  "connectionsDecline": "Decline",
+  "connectionsEmpty": "No connections yet",
+  "connectionsRequestsEmpty": "No pending requests",
+  "savedTitle": "Saved",
+  "savedEmpty": "Posts you save appear here",
+  "feedSave": "Save",
+  "postDelete": "Delete post",
+  "postDeleteConfirmTitle": "Delete this post?",
+  "postDeleteConfirmBody": "This permanently removes your post. This can't be undone.",
+  "postDeleted": "Post deleted",
+  "postNotPosted": "This post didn't upload, so nobody else can see it yet.",
+  "postNotPostedTile": "Not posted",
+  "postPostingTile": "Posting…",
+  "postPosting": "Still uploading. It will show here when it's up.",
+  "postNotPublished": "This post wasn't published: one of its photos didn't pass review, for example because it shows a customer's name, address or phone. Delete it and post the job again with other photos.",
+  "postNotPublishedTile": "Not published",
+  "feedSaved": "Saved",
+  "feedShowMore": "more",
+  "feedShowLess": "less",
+  "feedVideoEncoding": "Encoding…",
+  "feedVideoFailed": "Video couldn't be processed",
+  "feedCommentsTitle": "Comments",
+  "feedAddCommentHint": "Add a comment…",
+  "feedTabFollowing": "Following",
+  "feedTabDiscover": "Discover",
+  "feedTabTrending": "Trending",
+  "blockedTitle": "Blocked users",
+  "blockedEmpty": "You haven't blocked anyone",
+  "feedLike": "Like",
+  "feedComment": "Comment",
+  "feedShare": "Share",
+  "feedCostLabor": "Labor",
+  "feedCostMaterials": "Materials",
+  "feedCostTotal": "Total",
+  "postNewTitle": "Share a completed job",
+  "postPickJob": "Pick a completed job",
+  "postMediaSection": "Photos & video",
+  "postAddVideo": "Add a video (max 1 min)",
+  "postVideoReady": "Video ready",
+  "postVideoProcessing": "Preparing video…",
+  "postVideoTooLarge": "That video is too large even after compression. Try a shorter clip.",
+  "postVideoTooLargeMb": "That video is too large ({mb} MB). The maximum is 200 MB, so try a shorter clip.",
+  "@postVideoTooLargeMb": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "postVideoCompressFailed": "Couldn't process that video. Try another one.",
+  "postPickJobHint": "Pick a finished job to show off, or add one you did before.",
+  "postCreateJob": "Add a past job",
+  "postCaption": "Caption",
+  "postCaptionHint": "Say a little about the work",
+  "postPriceVisibility": "Show pricing",
+  "postPublic": "Show total",
+  "postRanged": "Show a range",
+  "postHidden": "Hide pricing",
+  "postAudience": "Audience",
+  "postAudienceLocal": "Local feed",
+  "postAudienceFollowers": "Followers",
+  "postAudiencePrivate": "Customer only",
+  "postPublish": "Post",
+  "postPublished": "Posted",
+  "postReviewRequestTitle": "Send a review request?",
+  "postReviewRequestSend": "Send request",
+  "portfolioTitle": "Portfolio",
+  "portfolioEmpty": "Share your first completed job to start your portfolio.",
+  "contractorProfileVerified": "Verified",
+  "contractorProfileReviews": "Reviews",
+  "contractorProfilePortfolio": "Recent work",
+  "contractorProfileMessage": "Message",
+  "contractorProfileBook": "Book a service",
+  "scheduleTitle": "Schedule",
+  "scheduleToday": "Today",
+  "scheduleUpcoming": "Upcoming",
+  "scheduleEmpty": "No appointments yet. Find a pro to book one.",
+  "scheduleOnTheWay": "On the way",
+  "apptStatusScheduled": "Scheduled",
+  "apptStatusEnRoute": "On the way",
+  "apptStatusInProgress": "In progress",
+  "apptStatusCompleted": "Completed",
+  "apptStatusCancelled": "Cancelled",
+  "apptMessage": "Message",
+  "apptReschedule": "Reschedule",
+  "apptCancel": "Cancel",
+  "apptCancelConfirmTitle": "Cancel this appointment?",
+  "apptCancelConfirmBody": "Your pro will be notified that this appointment was cancelled.",
+  "apptCancelKeep": "Keep appointment",
+  "apptMessageNoThread": "No conversation with this pro yet.",
+  "apptNotFound": "Appointment not found",
+  "searchPrompt": "What do you need done?",
+  "searchHint": "e.g. clean my deck, fix a sink",
+  "searchCategories": "Browse by category",
+  "searchNearbyPros": "Pros near you",
+  "searchOffline": "Search needs a connection. Browse your saved work meanwhile.",
+  "searchBooked": "Booked. See it under Schedule.",
+  "notifTitle": "Notifications",
+  "notifEmpty": "You're all caught up.",
+  "notifMarkAllRead": "Mark all read",
+  "notifEnable": "Turn on notifications",
+  "notifActionReply": "Reply",
+  "notifActionMarkRead": "Mark read",
+  "notifReplyFailed": "Couldn't send. Tap to open the chat.",
+  "alarmOnMyWay": "I'm on my way",
+  "alarmSnooze": "Snooze 10 min",
+  "alarmOpen": "Open",
+  "dashEmptyTitle": "Let's get you set up",
+  "dashEmptyBody": "Add your first job and customer. Everything saves right here on your phone.",
+  "dashAddFirstJob": "Add your first job",
+  "statusPending": "Pending",
+  "statusEstimated": "Estimated",
+  "statusScheduled": "Scheduled",
+  "statusInProgress": "In progress",
+  "statusCompleted": "Completed",
+  "statusCancelled": "Cancelled",
+  "authSignIn": "Sign in",
+  "authSignUp": "Sign up",
+  "authWelcomeBack": "Welcome back.",
+  "authContinueGoogle": "Continue with Google",
+  "authContinueApple": "Continue with Apple",
+  "authEmail": "Email",
+  "authPassword": "Password",
+  "authPasswordHint": "Create a password",
+  "authPasswordRule": "At least 8 characters.",
+  "authForgot": "Forgot password?",
+  "authInvalidCredentials": "That email or password is incorrect.",
+  "authNoAccount": "Don't have an account? Sign up",
+  "authHaveAccount": "Already have an account? Sign in",
+  "authName": "Name",
+  "authFirstName": "First name",
+  "authLastName": "Last name",
+  "authPhone": "Phone",
+  "authBusinessName": "Business name",
+  "authProProfileTitle": "Complete your pro profile",
+  "authProProfileBody": "This account isn't set up as a contractor yet. Add your business name to activate your pro tools.",
+  "authProProfileConfirm": "Activate pro profile",
+  "authProProfileSkip": "Continue as customer",
+  "authCreateAccount": "Create account",
+  "authCreateAccountTitle": "Create your account",
+  "authCreateAccountSub": "Sync across devices and back up everything you've added.",
+  "authOr": "or",
+  "authWhyAccount": "You can keep using the app without one. An account just syncs your work to the cloud.",
+  "authSignOut": "Sign out",
+  "authSessionExpired": "Your session expired. Please sign in again.",
+  "authSignedInAs": "Signed in as {name}",
+  "@authSignedInAs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "authSignInToSync": "Sign in to sync",
+  "authAnonymous": "You're using the app without an account",
+  "settingsTitle": "Settings",
+  "settingsAccount": "Account",
+  "settingsAppearance": "Appearance",
+  "settingsDarkMode": "Dark mode",
+  "settingsSync": "Sync",
+  "settingsSyncNow": "Sync now",
+  "settingsPendingChanges": "{count, plural, =0{All changes saved} =1{1 change waiting to sync} other{{count} changes waiting to sync}}",
+  "@settingsPendingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSubscription": "Subscription",
+  "settingsManagePlan": "Manage plan",
+  "settingsFreePlan": "Free plan",
+  "settingsTier1Plan": "Pro plan",
+  "settingsTier2Plan": "Workforce plan",
+  "settingsFullAccessPlan": "Full access",
+  "@settingsFullAccessPlan": {
+    "description": "Plan name while the launch giveaway is unlocking everything for an account that never paid."
+  },
+  "settingsFreeUntil": "Free until {date}",
+  "@settingsFreeUntil": {
+    "description": "Says when the giveaway ends, in place of a manage-subscription action there is nothing to manage for.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsUpgradeToPro": "Upgrade to Pro",
+  "settingsUpgradeToWorkforce": "Upgrade to Workforce",
+  "settingsManageSubscription": "Manage subscription",
+  "paywallTitle": "Make every quote your best one.",
+  "paywallTrial": "7-day free trial",
+  "paywallStartTrial": "Start free trial",
+  "paywallRestore": "Restore",
+  "paywallTerms": "Terms",
+  "paywallPrivacy": "Privacy",
+  "paywallComingSoon": "In-app purchases open soon. Everything you've added stays free in the meantime.",
+  "paywallPlanProTitle": "Pro",
+  "paywallPlanWorkforceTitle": "Workforce",
+  "paywallPlanLengthMonthly": "Auto-renewing monthly subscription",
+  "lockedTitle": "A premium feature",
+  "lockedUnlock": "Unlock",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "errorOffline": "You're offline. Connect to do this.",
+  "errorOfflineEstimate": "Estimates need a connection. We saved your photo and will process it when you're back online.",
+  "profileTitle": "Edit profile",
+  "profileSave": "Save changes",
+  "profileChangePassword": "Change password",
+  "profileSignOut": "Sign out",
+  "profileDeleteAccount": "Delete account",
+  "profileDeleteConfirm": "This permanently deletes your account and cannot be undone. Are you sure?",
+  "profileHourlyRate": "Hourly rate",
+  "profileBusinessName": "Business name",
+  "profileServiceZip": "Service-area ZIP",
+  "profileServiceZipHint": "e.g. 39631",
+  "profileServiceZipDesc": "Where you work. We use it to give you a local phone number and to show you to nearby customers.",
+  "profileServiceRadius": "How far you travel (miles)",
+  "profileServiceRadiusHint": "e.g. 25",
+  "profileSaved": "Profile updated",
+  "profileChangePhoto": "Change photo",
+  "profileFirstName": "First name",
+  "profileLastName": "Last name",
+  "profileEmail": "Email",
+  "profileEmailLocked": "Your email is your sign-in and can't be changed here.",
+  "profilePublicSection": "Public profile",
+  "profileTrades": "Trades you work",
+  "profileHeadline": "Headline",
+  "profileHeadlineHint": "e.g. Licensed painter · 10 yrs",
+  "profileBio": "About",
+  "profileBioHint": "Tell clients about your work and what you specialize in.",
+  "profileYearsExpLabel": "Years of experience",
+  "profileCollabHint": "Let other pros know you're open to teaming up.",
+  "profilePhone": "Phone",
+  "profileDangerZone": "Danger zone",
+  "changePasswordTitle": "Change password",
+  "changePasswordCurrent": "Current password",
+  "changePasswordNew": "New password",
+  "forgotTitle": "Reset password",
+  "forgotEmail": "Email",
+  "forgotSendCode": "Send code",
+  "forgotCode": "Verification code",
+  "forgotNewPassword": "New password",
+  "forgotReset": "Reset password",
+  "forgotCodeSent": "We sent a code to your email",
+  "forgotIntro": "Enter your email and we will send a code to reset your password.",
+  "forgotSuccess": "Password reset. Please sign in.",
+  "verifyTitle": "Get verified",
+  "verifyTier1Required": "Verification is a Pro feature. Upgrade to submit your business for review.",
+  "verifyUpgrade": "See plans",
+  "verifyStep1Title": "Business info",
+  "verifyBusinessName": "Business name",
+  "verifyEin": "EIN (optional)",
+  "verifyZip": "Service area ZIP",
+  "verifyRadius": "Service radius",
+  "verifyRadiusMiles": "{miles} mi",
+  "@verifyRadiusMiles": {
+    "placeholders": {
+      "miles": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyStep2Title": "Identity",
+  "verifyIdFront": "ID front",
+  "verifyIdBack": "ID back",
+  "verifySelfie": "Selfie",
+  "verifyStep3Title": "Portfolio",
+  "verifyPortfolio": "Add a few photos of your best work. You can skip this for now.",
+  "verifyStep4Title": "Agreement",
+  "verifyAgreeTerms": "I agree to the terms of service and verification policy.",
+  "verifyAgree10dlc": "By providing my phone number, I agree to receive SMS account, appointment and customer-messaging notifications from Hometown Workforce. Message frequency may vary. Standard Message and Data Rates may apply. Reply STOP to opt out. Reply HELP for help. We will not share mobile information with third parties for promotional or marketing purposes.",
+  "smsOptInTitle": "SMS notifications",
+  "smsOptInIntro": "Enter your personal mobile number to get account, appointment and customer-messaging text alerts from Hometown Workforce. This is where you receive alerts, not your business line.",
+  "smsOptInPhoneLabel": "Your mobile phone number",
+  "smsOptInPhoneHint": "(555) 123-4567",
+  "smsOptInConsent": "By providing your phone number, you agree to receive SMS account, appointment and customer-messaging notifications from Hometown Workforce. Message frequency may vary. Standard Message and Data Rates may apply. Reply STOP to opt out. Reply HELP for help. We will not share mobile information with third parties for promotional or marketing purposes.",
+  "smsOptInTerms": "Terms of Service",
+  "smsOptInPrivacy": "Privacy Policy",
+  "smsOptInPolicyLine": "See our {terms} and {privacy}.",
+  "smsOptInSubmit": "Sign up for SMS updates",
+  "smsOptInDone": "You're signed up for SMS updates.",
+  "smsOptInError": "We couldn't save your SMS sign-up. Check your connection and try again.",
+  "verifySubmit": "Submit application",
+  "verifySubmitFailed": "We couldn't submit your application. Check your connection and try again.",
+  "verifySubmittedTitle": "Application submitted",
+  "verifySubmittedBody": "Thanks. We review applications within 48 hours and will let you know once you are verified.",
+  "verifyComingSoon": "We will review your application and follow up by email.",
+  "trustChipUnverifiedTitle": "Get approved to take clients",
+  "trustChipUnverifiedBody": "Use every tool now. To be hired by customers and accept referred jobs, get approved by an admin. It's free.",
+  "trustChipUnverifiedCta": "Get approved",
+  "trustChipReviewTitle": "Application under review",
+  "trustChipReviewBody": "We're reviewing your details. You'll be hireable as soon as you're approved. Keep using your tools meanwhile.",
+  "trustChipRejectedTitle": "Approval needs attention",
+  "trustChipRejectedBody": "Your application wasn't approved. Review the reason and resubmit.",
+  "trustChipRejectedCta": "Review & resubmit",
+  "trustChipApprovedTitle": "Approved Pro",
+  "trustChipApprovedBody": "You're verified. Customers can hire you and pros can refer you work.",
+  "trustGateTitle": "Approval required",
+  "trustGateBody": "An admin needs to approve you before you can {action}. It's free: just add a few details so customers can trust you.",
+  "trustGateActionReceiveClients": "be hired by customers",
+  "trustGateActionReceiveReferrals": "accept referred jobs",
+  "trustGateActionPublicProfile": "publish your public profile",
+  "trustGateCta": "Get approved",
+  "approvedProBadge": "Approved Pro",
+  "phoneTitle": "Business line",
+  "phoneActivating": "Activating your business line...",
+  "phoneActivatingBody": "Your number is being provisioned. Check back shortly.",
+  "phoneNeedsZipTitle": "Where do you work?",
+  "phoneNeedsZipBody": "Add your service-area ZIP code so we can give you a phone number that's local to your customers. People are far more likely to answer a local number.",
+  "phoneNeedsZipAction": "Add your service area",
+  "phoneNumber": "Your business number",
+  "phoneCopy": "Copy",
+  "phoneCopied": "Number copied",
+  "phoneUsage": "Usage this month",
+  "phoneCalls": "{count, plural, =1{1 call} other{{count} calls}}",
+  "@phoneCalls": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "phoneTexts": "{count, plural, =1{1 text} other{{count} texts}}",
+  "@phoneTexts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "phoneBehavior": "Line behavior",
+  "phoneGreeting": "Greeting",
+  "phoneGreetingHint": "The first thing the assistant says to a new customer who texts this number.",
+  "phoneAutoReply": "AI auto-reply",
+  "phoneAutoReplyDesc": "The assistant answers new texts and follows up until a job is booked. Turn off to handle every text yourself.",
+  "phoneBusinessHours": "Business hours only",
+  "phoneBusinessHoursDesc": "Outside your set hours, the assistant lets customers know you'll reply the next working day.",
+  "phoneVacation": "Vacation mode",
+  "phoneVacationDesc": "Pause new bookings. The assistant still replies politely and saves the lead for later.",
+  "phoneForwarding": "Forward calls to my phone",
+  "phoneForwardingDesc": "Incoming calls to your business number ring your personal phone.",
+  "phoneForwardNumber": "Forward to this number",
+  "phoneForwardNumberHint": "e.g. (555) 123-4567",
+  "phoneSave": "Save settings",
+  "phoneSaved": "Settings saved",
+  "phoneTier2Required": "The business line is a Workforce feature. Upgrade to claim your number.",
+  "phoneUpgrade": "See plans",
+  "phoneActiveLabel": "Active",
+  "phoneHowTitle": "How your line works",
+  "phoneHowStep1": "Share this number with customers, or put it on your truck, cards and listings.",
+  "phoneHowStep2": "When they text, your assistant replies right away: it answers questions, quotes and books jobs.",
+  "phoneHowStep3": "Every conversation lands in your inbox. Jump in any time and the assistant steps aside.",
+  "phoneUsageCalls": "Calls",
+  "phoneUsageTexts": "Texts",
+  "settingsEditProfile": "Edit profile",
+  "settingsBusinessLine": "Business line",
+  "menuViewAsConsumer": "View as consumer",
+  "menuViewAsContractor": "Back to contractor view",
+  "menuGetVerified": "Get verified",
+  "menuVerificationPending": "Verification pending",
+  "menuVerifiedBadge": "Verified pro",
+  "menuHelpSupport": "Help & support",
+  "menuPlanFree": "Free plan",
+  "menuPlanTier1": "Pro toolkit",
+  "menuPlanTier2": "Workforce pro",
+  "menuGuestTitle": "Guest",
+  "menuGuestSubtitle": "Sign in to sync across devices",
+  "menuOpenProfile": "Account menu",
+  "authSignOutConfirmBody": "You can sign back in anytime. Your data stays safe on this device.",
+  "reportPostAction": "Report post",
+  "reportPostTitle": "Why are you reporting this?",
+  "reportReasonSpam": "Spam or misleading",
+  "reportReasonInappropriate": "Inappropriate content",
+  "reportReasonScam": "Scam or fraud",
+  "reportReasonOther": "Something else",
+  "reportSubmitted": "Thanks. Our team will review this post.",
+  "blockUserAction": "Block this pro",
+  "blockUserConfirmTitle": "Block this pro?",
+  "blockUserConfirmBody": "You won't see their posts in your feed anymore. You can unblock them from Settings.",
+  "blockUserDone": "Pro blocked",
+  "blockedUsersTitle": "Blocked users",
+  "blockedUsersEmpty": "You haven't blocked anyone.",
+  "commonUnblock": "Unblock",
+  "commonBlock": "Block",
+  "settingsPrivacySection": "Privacy & security",
+  "settingsLegalSection": "Legal",
+  "legalPrivacy": "Privacy Policy",
+  "legalTerms": "Terms of Service",
+  "settingsAbout": "About this app",
+  "aboutLicenses": "Open-source licenses",
+  "authAgreeNotice": "By continuing you agree to our",
+  "paywallPerkSnap": "Quote from a photo in seconds",
+  "paywallPerkMagicLink": "Send a magic link to collect photos",
+  "paywallPerkUnlimited": "Unlimited jobs, photos, and receipts",
+  "paywallPerkSync": "Sync across all your devices",
+  "paywallHeadline": "Choose the plan that grows your business",
+  "paywallSubhead": "Start with a 7-day free trial. Cancel anytime.",
+  "paywallPerMonth": "/mo",
+  "paywallAutoRenew": "Auto-renewable monthly subscription",
+  "paywallPerYear": "/yr",
+  "paywallYearlyPerMonth": "About {price}/mo",
+  "@paywallYearlyPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallYearlySave": "Save {percent}%",
+  "@paywallYearlySave": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallAutoRenewYearly": "Auto-renewable yearly subscription",
+  "paywallPlanLengthYearly": "Auto-renewing yearly subscription",
+  "paywallProTagline": "Run your jobs like a pro",
+  "paywallWorkforceTagline": "Let AI run your phone line",
+  "paywallEverythingInPro": "Everything in Pro, plus:",
+  "paywallMostPopular": "Most popular",
+  "paywallContinue": "Start free trial",
+  "paywallSelectPlan": "Select",
+  "paywallSelected": "Selected",
+  "paywallRestored": "Purchases restored",
+  "paywallNothingToRestore": "No previous purchases found",
+  "postGuidelinesNotice": "By posting you agree to our Community Guidelines",
+  "profileDeleteLocalDone": "Your account and local data were deleted.",
+  "paywallChoosePlan": "Choose your plan",
+  "paywallMonthly": "Monthly",
+  "paywallYearly": "Yearly",
+  "paywallTierPro": "Pro",
+  "paywallTierWorkforce": "Workforce",
+  "paywallBestValue": "Best value",
+  "paywallPurchaseFailed": "The purchase didn't go through. You were not charged.",
+  "paywallLegalDisclosure": "Subscriptions renew automatically for the same price and length unless canceled at least 24 hours before the current period ends. Payment is charged to your store account on confirmation, and your account is charged for renewal within 24 hours before the period ends. Manage or cancel anytime in your account settings.",
+  "paywallHaveCode": "Have a code?",
+  "settingsRestorePurchases": "Restore purchases",
+  "jobAddress": "Address",
+  "jobMarkDone": "Mark done",
+  "jobCreateInvoice": "Create invoice",
+  "jobViewInvoice": "View invoice",
+  "jobViewEstimate": "View estimate",
+  "jobDraftInvoiceTitle": "This job already has a draft invoice",
+  "jobDraftInvoiceBody": "{amount}, not sent yet. Open it to finish it, or create another if this is a separate bill.",
+  "@jobDraftInvoiceBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "jobDraftInvoiceOpen": "Open the draft",
+  "jobDraftInvoiceNew": "Create another invoice",
+  "jobInvoiceRow": "Invoice {number}",
+  "@jobInvoiceRow": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "customerText": "Text",
+  "estimateDeleteConfirm": "Delete this estimate? This can't be undone.",
+  "estimateViewJob": "View linked job",
+  "estimateSaved": "Estimate saved",
+  "commonShare": "Share",
+  "invoiceSaved": "Invoice saved",
+  "invoiceCreatedOn": "Created",
+  "invoiceSentOn": "Sent",
+  "invoicePaidOn": "Paid",
+  "commonExportCsv": "Export CSV",
+  "commonTotal": "Total",
+  "commonSearchHint": "Search",
+  "apptRescheduled": "Appointment rescheduled",
+  "threadFallbackName": "Customer",
+  "settingsTheme": "Theme",
+  "settingsThemeSystem": "System",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsLanguage": "Language",
+  "errorNetwork": "Connection problem. Please try again.",
+  "errorTooManyRequests": "Too many attempts. Wait a moment and try again.",
+  "errorServer": "Something went wrong on our end. Please try again.",
+  "errorUnauthorized": "Please sign in again.",
+  "errorForbidden": "You don't have access to that.",
+  "errorConflict": "That was changed somewhere else. Pull to refresh.",
+  "errorSlotTaken": "That time is already booked. Pick another one.",
+  "errorStorage": "Couldn't save on this device. Please try again.",
+  "feedBefore": "Before",
+  "feedAfter": "After",
+  "feedSending": "Sending",
+  "feedLocalPro": "Local pro",
+  "feedProNumber": "Pro #{id}",
+  "@feedProNumber": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "commentYou": "You",
+  "commentDeleteTitle": "Delete comment?",
+  "commentDeleteBody": "This comment will be removed for everyone.",
+  "scheduleYourPro": "Your pro",
+  "jobCapReached": "You've reached the free limit of 50 jobs. Create an account to keep going.",
+  "feedShareFallback": "Check out this local work",
+  "categoryCleaning": "Cleaning",
+  "categoryPlumbing": "Plumbing",
+  "categoryElectrical": "Electrical",
+  "categoryPainting": "Painting",
+  "categoryLandscaping": "Landscaping",
+  "categoryHandyman": "Handyman",
+  "categoryMoving": "Moving",
+  "categoryHvac": "HVAC",
+  "categoryRoofing": "Roofing",
+  "categoryFlooring": "Flooring",
+  "categoryAppliances": "Appliances",
+  "categoryPestControl": "Pest control",
+  "calendarTitle": "Schedule",
+  "calendarEmpty": "Nothing scheduled yet. Add a date to a job and it shows up here.",
+  "calendarToday": "Today",
+  "calendarThisWeek": "This week",
+  "calendarLater": "Later",
+  "calendarUnscheduled": "No date yet",
+  "scheduleStatToday": "Today",
+  "scheduleTimeBlocked": "Time blocked off",
+  "scheduleTimeUnblocked": "Time freed up",
+  "scheduleSelectJobs": "Select jobs",
+  "scheduleMarkDone": "Mark done",
+  "scheduleSelected": "{count} selected",
+  "@scheduleSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduleStatWeek": "This week",
+  "scheduleStatUnscheduled": "Unscheduled",
+  "scheduleStatNext": "Next up",
+  "scheduleEmptyTitle": "This day is open",
+  "scheduleEmptyMessage": "No jobs or appointments scheduled. Add one or set your availability so customers can book.",
+  "scheduleAddJob": "New job",
+  "scheduleSetAvailability": "Set availability",
+  "apptRate": "Rate your pro",
+  "apptYourRating": "Your rating",
+  "apptRateTitle": "How did it go?",
+  "apptRateComment": "Add a comment (optional)",
+  "apptRateSubmit": "Submit review",
+  "apptRated": "Thanks for your review!",
+  "dashPaidWeek": "Paid this week",
+  "dashOutstanding": "Outstanding",
+  "dashGetStarted": "Get started",
+  "dashStepCustomer": "Add your first customer",
+  "dashStepJob": "Create your first job",
+  "dashStepEstimate": "Snap a photo estimate",
+  "commonUndo": "Undo",
+  "lockTitle": "Hometown Workforce is locked",
+  "lockUnlock": "Unlock",
+  "settingsAppLock": "Biometric unlock",
+  "settingsAppLockFailed": "Couldn't verify. App lock unchanged.",
+  "bookingConfirmedTitle": "You're booked!",
+  "bookingConfirmedBody": "Your appointment is confirmed.",
+  "bookingConfirmedWith": "Your appointment with {name} is confirmed.",
+  "@bookingConfirmedWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bookingViewAppointment": "View appointment",
+  "bookingKeepChatting": "Keep chatting",
+  "projectsTitle": "Projects",
+  "projectsEmptyTitle": "No projects yet",
+  "projectsEmptyBody": "Group work that takes several visits, like a backyard refresh, into one plan you can book step by step.",
+  "projectsNew": "New project",
+  "projectsActive": "Active",
+  "projectsClosed": "Closed",
+  "projectsJobsProgress": "{done} of {total} jobs",
+  "@projectsJobsProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "projectsNextVisit": "Next: {label}",
+  "@projectsNextVisit": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "projectStepBook": "Book",
+  "projectStepMarkDone": "Mark done",
+  "projectStepReopen": "Mark as planned",
+  "projectStepRemove": "Remove step",
+  "projectAddStep": "Add step",
+  "projectStepHint": "Step title",
+  "projectClose": "Close project",
+  "projectReopen": "Reopen project",
+  "projectDelete": "Delete project",
+  "projectDeleteConfirm": "Delete this project? Booked appointments stay on your schedule.",
+  "projectStepLinked": "Appointment linked to your project.",
+  "projectDescribeLabel": "What do you want to get done?",
+  "projectDescribeHint": "e.g. refresh my backyard before summer",
+  "projectGeneratePlan": "Generate plan",
+  "projectPlanSteps": "Plan",
+  "projectTitleLabel": "Project name",
+  "projectCreate": "Create project",
+  "jobOnMyWay": "On my way",
+  "jobOnMyWayMessage": "Hi {name}! I'm on my way to your place now. See you soon. (Sent from Hometown Workforce)",
+  "@jobOnMyWayMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "messagesAnonTitle": "Sign in to message customers",
+  "messagesAnonBody": "Customer conversations need an account so replies reach you anywhere.",
+  "socialAnonTitle": "Sign in to share your work",
+  "socialAnonBody": "Create a free account to post finished jobs and build your local reputation.",
+  "authSignInCta": "Sign in or create account",
+  "feedEmptyCta": "Find a pro",
+  "threadSearchHint": "Search conversations",
+  "threadSortLabel": "Sort",
+  "threadSortRecent": "Recent activity",
+  "threadSortCreated": "Newest first",
+  "threadSortAppointment": "Next appointment",
+  "threadFilterAppointments": "Active jobs",
+  "threadYouPrefix": "You: ",
+  "threadNoMessages": "No messages yet",
+  "threadApptOn": "Appointment {date}",
+  "@threadApptOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "threadSearchEmpty": "No conversations match “{query}”",
+  "@threadSearchEmpty": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "estimatorTakePhoto": "Take a photo",
+  "estimatorFromGallery": "Choose from gallery",
+  "estimateLivePrices": "Live prices",
+  "estimateApproxPrice": "Est.",
+  "calendarDayEmpty": "Nothing scheduled for this day.",
+  "scheduleDayEmpty": "No appointments this day. Tap search to book a pro.",
+  "estimatorConvertToJob": "Convert to job",
+  "estimatorUseInJob": "Use in this job",
+  "estimatorConvertedToJob": "Saved as a job",
+  "estimatorMarkupHint": "Materials pickup fee",
+  "estimatorRefine": "Refine estimate",
+  "estimatorYourAnswer": "Your answer",
+  "commonAll": "All",
+  "invoiceFilterOutstanding": "Outstanding",
+  "invoiceFilterPaid": "Paid",
+  "invoiceFilterDraft": "Draft",
+  "invoiceSearchHint": "Search by client, job, or amount",
+  "invoiceStatOverdue": "Overdue",
+  "invoiceStatAvgDays": "Avg days to pay",
+  "invoiceStatDays": "{days}d",
+  "@invoiceStatDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "invoiceActionResend": "Resend to client",
+  "invoiceActionDuplicate": "Duplicate",
+  "invoiceActionDelete": "Delete invoice",
+  "invoiceActionCopyNumber": "Copy invoice #",
+  "invoiceDeleted": "Invoice deleted",
+  "invoiceDuplicated": "Draft copy created",
+  "invoiceNumberCopied": "Invoice number copied",
+  "invoiceDeleteConfirmTitle": "Delete this invoice?",
+  "invoiceDeleteConfirmBody": "This permanently removes the invoice. This can't be undone.",
+  "invoiceOverdueDays": "{days}d overdue",
+  "@invoiceOverdueDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "sortNewest": "Newest first",
+  "sortOldest": "Oldest first",
+  "sortAmountHigh": "Amount: high to low",
+  "sortAmountLow": "Amount: low to high",
+  "sortMilesHigh": "Distance: long to short",
+  "sortMilesLow": "Distance: short to long",
+  "sortBy": "Sort by",
+  "commonDelete": "Delete",
+  "invoiceStep1": "Pick a customer and add line items",
+  "invoiceStep2": "Send the invoice in one tap",
+  "invoiceStep3": "Get paid and track it here",
+  "invoiceEditTitle": "Edit invoice",
+  "invoiceBillTo": "Bill to",
+  "invoicePickCustomer": "Choose a customer",
+  "invoiceNoCustomer": "No customer linked",
+  "invoiceAddCustomer": "Add \"{name}\"",
+  "@invoiceAddCustomer": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invoiceAddCustomerNew": "Add new customer",
+  "invoiceLineItems": "Details",
+  "invoiceAddLine": "Add line item",
+  "invoiceAddService": "Service",
+  "invoiceAddProduct": "Product",
+  "invoiceLineDesc": "Description",
+  "invoiceLineQty": "Qty",
+  "invoiceLineUnitPrice": "Unit price",
+  "invoiceImportEstimate": "Import from estimate",
+  "invoiceImportEstimateTitle": "Choose an estimate",
+  "invoiceSubtotal": "Subtotal",
+  "invoiceDiscount": "Discount",
+  "invoiceTax": "Tax",
+  "invoiceTaxRate": "Tax rate %",
+  "invoiceGrandTotal": "Total",
+  "invoiceNotes": "Notes",
+  "invoiceNotesHint": "Payment terms, thank-you note, etc.",
+  "invoiceDueDate": "Due date",
+  "invoiceSetDueDate": "Set due date",
+  "invoiceNoLines": "Add at least one line item to bill.",
+  "invoiceLineKindService": "Service",
+  "invoiceLineKindProduct": "Product",
+  "invoiceNoEstimates": "No estimates to import yet.",
+  "jobsSearchHint": "Search jobs",
+  "jobFilterActive": "In progress",
+  "jobFilterScheduled": "Scheduled",
+  "jobFilterDone": "Completed",
+  "listNoMatches": "No matches",
+  "feedNoCommentsYet": "Be the first to comment",
+  "contractorNoReviews": "No reviews yet",
+  "projectLoadError": "Couldn't load this project. Pull to retry.",
+  "estimatesSearchHint": "Search estimates",
+  "projectsSearchHint": "Search projects",
+  "receiptsSearchHint": "Search receipts",
+  "mileageSearchHint": "Search mileage",
+  "customersSearchHint": "Search customers",
+  "commonThisMonth": "This month",
+  "commonAllTime": "All time",
+  "filterThisWeek": "This week",
+  "filterThisYear": "This year",
+  "estimatorLaborOnly": "Labor only. No itemized materials for this job.",
+  "estimateApproxNote": "Estimated prices. Check them at your supplier.",
+  "commonSaving": "Saving…",
+  "commonEdit": "Edit",
+  "estimateUnitPrice": "Unit price",
+  "estimateQuantity": "Quantity",
+  "estimateEditMaterial": "Edit material",
+  "customerLifetimeValue": "Lifetime value",
+  "customerCompletedJobs": "Completed",
+  "customerActiveJobs": "Active",
+  "customerMapAction": "Map",
+  "feedAllCaughtUp": "You're all caught up",
+  "contractorStatRating": "Rating",
+  "contractorStatReviews": "Reviews",
+  "contractorStatProjects": "Projects",
+  "estimateEach": "/ea",
+  "estimateIncludeMaterials": "Include materials in quote",
+  "threadAssistant": "Assistant",
+  "threadYou": "You",
+  "threadCustomer": "Customer",
+  "dateToday": "Today",
+  "dateYesterday": "Yesterday",
+  "dateTomorrow": "Tomorrow",
+  "dateNextWeek": "Next week",
+  "datePick": "Pick a date",
+  "jobCardEstimatedPrice": "Estimated Price",
+  "jobCardTravelTime": "Travel Time",
+  "jobCardLocationOff": "Turn on location",
+  "jobCardStartTime": "Start Time",
+  "jobCardLastMessage": "Last Message",
+  "jobCardJobsCount": "{count} jobs",
+  "@jobCardJobsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "threadAiAnswering": "AI is replying for you",
+  "invoiceNumber": "Invoice",
+  "invoiceFrom": "From",
+  "invoiceServiceRendered": "Service rendered",
+  "chatActionAppointmentConfirmed": "Appointment booked",
+  "chatActionViewAppointment": "View appointment",
+  "chatActionProposedTime": "Proposed time",
+  "chatActionAccept": "Accept",
+  "chatActionPickAnother": "Pick another",
+  "chatActionQuoteReady": "Estimate ready",
+  "chatActionViewQuote": "Review estimate",
+  "chatActionPhotoRequested": "Photos needed",
+  "chatActionAddPhotos": "Add photos",
+  "chatActionPaymentReady": "Payment ready",
+  "chatActionPayNow": "View invoice",
+  "chatActionDecisionNeeded": "Your input needed",
+  "threadFilterArchived": "Archived",
+  "threadArchive": "Archive",
+  "threadUnarchive": "Unarchive",
+  "threadArchived": "Conversation archived",
+  "threadUnarchived": "Conversation restored",
+  "gateSignInTitle": "Sign in to continue",
+  "gateSignInBody": "Create a free account to use this feature and sync across devices.",
+  "gateSignInCta": "Sign in",
+  "gateTier1Title": "Unlock with Pro",
+  "gateTier1Body": "This is a Pro feature. Get the photo estimator, magic links and more.",
+  "gateTier1Cta": "See plans",
+  "gateTier2Title": "Unlock with Workforce",
+  "gateTier2Body": "Your business line, auto-replies, and earnings tools come with Workforce (US only).",
+  "gateTier2Cta": "Upgrade to Workforce",
+  "gateLockedBadge": "Premium",
+  "viewingAsConsumer": "Viewing as a customer",
+  "backToMyWork": "Back to my work",
+  "trackTitle": "On the way",
+  "trackShareLocation": "Share my location",
+  "trackStopSharing": "Stop sharing",
+  "trackArrived": "Arrived",
+  "trackEtaMinutes": "{min} min away",
+  "@trackEtaMinutes": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "trackArrivingNow": "Arriving now",
+  "trackProOnTheWay": "Your pro is on the way",
+  "trackWaitingForPro": "Waiting for your pro to start sharing…",
+  "trackNotSharingYet": "Your pro isn't sharing their location yet. It will appear here as soon as they do.",
+  "trackGoBack": "Go back",
+  "trackLocationDenied": "Location permission is needed to share your position.",
+  "trackEnRouteCustomer": "Your pro is heading to you",
+  "trackNotificationTitle": "Sharing your live location",
+  "trackNotificationText": "Your customer can see you on the way. Tap Arrived or Stop to end.",
+  "trackNotificationChannel": "Live trip sharing",
+  "trackProSharing": "Sharing your live location",
+  "trackProStartHint": "Let your customer watch you arrive in real time.",
+  "trackProSharingHint": "Keeps sharing even if you lock your phone. Tap Arrived when you get there.",
+  "trackDestinationLabel": "Heading to",
+  "trackStartRoute": "Start route",
+  "trackConnecting": "Connecting…",
+  "trackConnectingLocation": "Connecting to your location…",
+  "trackInDistance": "In {distance}",
+  "@trackInDistance": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "trackArriveAtDestination": "Arrive at your destination",
+  "trackOpenInMaps": "Navigate in Google Maps",
+  "trackClose": "Close",
+  "paywallTier2Title": "Get your business line",
+  "paywallPerkBusinessLine": "A dedicated business number that texts customers for you",
+  "paywallPerkAutoReply": "Replies, books jobs and confirms on its own, 24/7",
+  "paywallPerkEarnings": "Earnings dashboard, invoicing, and payouts",
+  "paywallPerkReferrals": "Priority support for your business",
+  "paywallTier2UsOnly": "Workforce is available to US-based pros only.",
+  "earningsTitle": "Earnings",
+  "earningsToday": "Today",
+  "earningsWeek": "This week",
+  "earningsMonth": "This month",
+  "earningsYear": "This year",
+  "earningsAllTime": "All time",
+  "earningsPaid": "Paid",
+  "earningsOutstanding": "Outstanding",
+  "earningsJobsPaid": "{count} paid invoices",
+  "earningsEmpty": "No earnings yet. Paid invoices show up here.",
+  "earningsAvgInvoice": "Avg invoice",
+  "referralsTitle": "Invite a pro",
+  "referralsBody": "Share your code and invite a pro you trust to Hometown Workforce.",
+  "referralsReward": "They get {referredDays} days of Workforce free. You get {rewardDays} days free for each one who subscribes, up to {maxRewards}.",
+  "@referralsReward": {
+    "placeholders": {
+      "referredDays": {
+        "type": "int"
+      },
+      "rewardDays": {
+        "type": "int"
+      },
+      "maxRewards": {
+        "type": "int"
+      }
+    }
+  },
+  "referralsProgress": "{successful} subscribed · {pending} pending",
+  "@referralsProgress": {
+    "placeholders": {
+      "successful": {
+        "type": "int"
+      },
+      "pending": {
+        "type": "int"
+      }
+    }
+  },
+  "referralsYourCode": "Your code",
+  "referralsShare": "Share invite",
+  "referralsCopied": "Code copied",
+  "referralsScanTitle": "Scan to join",
+  "navEarnings": "Earnings",
+  "navReferrals": "Invite a pro",
+  "promoRedeemRow": "Redeem a code",
+  "promoRedeemTitle": "Redeem a promo code",
+  "promoRedeemHint": "Enter code",
+  "promoRedeemAction": "Redeem",
+  "promoRedeemSignInFirst": "Sign in first to redeem a code.",
+  "promoRedeemSuccess": "{days} free days of Workforce added!",
+  "@promoRedeemSuccess": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "feedbackRow": "Send feedback",
+  "feedbackTitle": "Send feedback",
+  "feedbackTypeBug": "Bug",
+  "feedbackTypeSuggestion": "Suggestion",
+  "feedbackHint": "Describe what happened or what you'd like",
+  "feedbackAttach": "Attach screenshot",
+  "feedbackAttached": "Screenshot attached",
+  "feedbackSend": "Send",
+  "feedbackSent": "Thanks! Your feedback was sent.",
+  "feedbackFailed": "Could not send your feedback. Please try again.",
+  "leadTimeLabel": "Minimum booking notice",
+  "leadTimeHelp": "How far ahead customers must schedule",
+  "leadTimeDefault": "Default (4 business days)",
+  "leadTimeHours": "{hours} hours",
+  "@leadTimeHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "leadTimeDays": "{days} days",
+  "@leadTimeDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "leadTimeOneDay": "1 day",
+  "@earningsJobsPaid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "magicLinkScan": "Scan to upload photos",
+  "onboardingProfileTitle": "Set up your work",
+  "onboardingProfileBody": "This helps estimate jobs accurately. You can change it anytime.",
+  "onboardingHourlyRate": "Your hourly rate",
+  "onboardingTrades": "What do you do?",
+  "onboardingContinue": "Continue",
+  "tradePainting": "Painting",
+  "tradePlumbing": "Plumbing",
+  "tradeElectrical": "Electrical",
+  "tradeLandscaping": "Landscaping",
+  "tradeHandyman": "Handyman",
+  "tradeCleaning": "Cleaning",
+  "tradeCarpentry": "Carpentry",
+  "tradeHvac": "HVAC",
+  "tradeRoofing": "Roofing",
+  "tradeFlooring": "Flooring",
+  "notifSettingsTitle": "Notifications",
+  "notifChannels": "What you're notified about",
+  "notifQuietHours": "Quiet hours",
+  "notifQuietHoursBody": "Hold notifications outside your hours and deliver them when your day starts. Nothing is lost. Job alarms and live job updates still come through.",
+  "notifQuietFrom": "From",
+  "notifQuietTo": "To",
+  "notifQuietFollowsHours": "Follow my working hours",
+  "notifQuietFollowsHoursBody": "From an hour after you finish to an hour before you start, from the hours you set in Availability.",
+  "notifChMessages": "Messages",
+  "notifChAppointments": "Appointments",
+  "notifChAlarms": "Pre-job alarms",
+  "notifChAiActions": "Auto actions",
+  "notifChSocial": "Social",
+  "notifChAccount": "Account",
+  "notifChDigest": "Weekly digest",
+  "settingsNotifications": "Notifications",
+  "socialTabPortfolio": "Portfolio",
+  "socialTabFeed": "Feed",
+  "socialTabLeaderboard": "Leaderboard",
+  "leaderboardTitle": "Local leaderboard",
+  "leaderboardBody": "Top pros in your area by completed jobs, response time, and rating.",
+  "leaderboardYourRank": "Your standing",
+  "leaderboardJobsDone": "{count} jobs completed",
+  "leaderboardComingSoon": "Rankings unlock as more pros join your area.",
+  "leaderboardThisMonth": "This month",
+  "@leaderboardJobsDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "conflictTitle": "Your change was overwritten",
+  "conflictBody": "Someone updated this from another device. Reapply your edit on top, or discard it.",
+  "conflictReapply": "Reapply mine",
+  "conflictDiscard": "Discard",
+  "conflictReapplied": "Your edit was reapplied",
+  "settingsClearData": "Clear local data",
+  "settingsClearDataConfirm": "This removes all jobs, customers, messages, and other data stored on this device. Data synced to your account stays safe and re-downloads when you sign in. Continue?",
+  "settingsClearDataDone": "Local data cleared",
+  "settingsClearDataFailed": "Couldn't clear local data. Please try again.",
+  "leaderboardStatThisMonth": "This month",
+  "leaderboardStatLifetime": "Lifetime jobs",
+  "leaderboardStatRating": "Avg rating",
+  "leaderboardStatResponse": "Response",
+  "splashTagline": "The pocket toolkit for home-service pros",
+  "invoicePdfTitle": "INVOICE",
+  "invoicePdfBillTo": "BILL TO",
+  "invoicePdfIssued": "Issued",
+  "invoicePdfDue": "Due",
+  "invoicePdfStatus": "Status",
+  "invoicePdfSubtotal": "Subtotal",
+  "invoicePdfDiscount": "Discount",
+  "invoicePdfTax": "Tax",
+  "invoicePdfTotal": "Total",
+  "invoicePdfNotes": "NOTES",
+  "invoicePdfFooterThankYou": "Thank you for your business · {business}",
+  "@invoicePdfFooterThankYou": {
+    "placeholders": {
+      "business": {
+        "type": "String"
+      }
+    }
+  },
+  "estimatePdfTitle": "ESTIMATE",
+  "estimatePdfPreparedFor": "PREPARED FOR",
+  "estimatePdfIssued": "Issued",
+  "estimatePdfStatus": "Status",
+  "estimatePdfScopeOfWork": "SCOPE OF WORK",
+  "estimatePdfMaterials": "Materials & supplies",
+  "estimatePdfLabor": "Labor",
+  "estimatePdfEstimatedTotal": "Estimated total",
+  "estimatePdfDisclaimer": "This is an estimate. Final pricing may vary with scope and site conditions. Materials, labor, and a standard service fee are included in the total above.",
+  "estimatePdfFooterPreparedBy": "Prepared by {business} · Hometown Workforce",
+  "@estimatePdfFooterPreparedBy": {
+    "placeholders": {
+      "business": {
+        "type": "String"
+      }
+    }
+  },
+  "ratePromptTitle": "Enjoying Hometown Workforce?",
+  "ratePromptBody": "A quick rating helps more pros find the app.",
+  "ratePromptRate": "Rate it",
+  "ratePromptNever": "Don't show again",
+  "ratePromptLater": "Later",
+  "notifNudgeText": "Notifications are off, so you could miss new texts and jobs.",
+  "notifNudgeEnable": "Turn on",
+  "threadFilterNoAppt": "Pending jobs",
+  "threadFilterCompleted": "Completed",
+  "threadFilterSms": "SMS",
+  "threadFilterPinned": "Pinned",
+  "threadSortName": "Name",
+  "threadSortFirstAppt": "First appointment",
+  "threadSortLastAppt": "Last appointment",
+  "threadSortAsc": "Ascending",
+  "threadSortDesc": "Descending",
+  "blockedProLabel": "Pro #{id}",
+  "@blockedProLabel": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateDeleted": "Estimate deleted",
+  "menuSupportEmail": "Write to us: support@wfskills.com",
+  "selfBookHint": "Text this number from your own phone to book jobs. The assistant knows it's you.",
+  "messengerSelfBook": "Book my own job by text",
+  "selfBookDraft": "Book [service] for [client name] on [day] at [time], $[price]",
+  "phoneSelfBookTitle": "Book your own jobs by text",
+  "phoneSelfBookBody": "Text your business line from your personal phone and the assistant recognizes you: no customer questions, no minimum notice, straight onto your schedule. Try: \"Book a gutter cleaning for Anna Perez on Friday at 9am, $150\".",
+  "navAgenda": "Schedule",
+  "commonSearch": "Search",
+  "scheduleSearchHint": "Search jobs, address, notes",
+  "scheduleFilterAll": "All",
+  "scheduleOverlapBadge": "Overlaps",
+  "scheduleOverlapWarning": "{count, plural, =1{1 job overlaps another} other{{count} jobs overlap}}",
+  "@scheduleOverlapWarning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduleEndsAt": "ends {time}",
+  "@scheduleEndsAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "jobDuration": "Duration",
+  "jobDuration1h": "1 hour",
+  "jobDuration2h": "2 hours",
+  "jobDurationHalfDay": "Half day",
+  "jobDurationFullDay": "Full day",
+  "jobDurationCustom": "Custom",
+  "scheduleOverlapView": "View",
+  "scheduleOverlapShowAll": "Show all",
+  "clientSheetTitle": "Customer & jobs",
+  "clientSheetViewCustomer": "View customer",
+  "clientSheetNoPhone": "No phone number on this conversation",
+  "clientSheetNoJobs": "No jobs on this conversation yet",
+  "clientSheetNoTime": "No time set",
+  "clientSheetNotSynced": "This job hasn't reached this phone yet. It becomes editable here once it syncs.",
+  "customerViewTitle": "What the customer sees",
+  "customerViewLaborOnly": "They buy the materials",
+  "customerViewWithMaterials": "We pick up the materials",
+  "customerViewPickupNote": "The difference is the materials plus {pct}% for the trip.",
+  "@customerViewPickupNote": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "howToGuideButton": "How To Guide",
+  "howToGuideTitle": "How this job gets done",
+  "howToGuideEmpty": "Fill in the job, then tap How To Guide.",
+  "howToGuideBreakdown": "How the price was worked out",
+  "howToGuidePriceApplied": "Estimate updated",
+  "howToGuideNeedMore": "Add a bit more detail and try again.",
+  "howToGuideFailed": "Couldn't write the guide. Try again in a moment.",
+  "addOnsTitle": "Add-ons",
+  "addOnsSubtitle": "Turn on what your business needs.",
+  "addOnsEmpty": "No add-ons are available yet.",
+  "addOnsLoadFailed": "Couldn't load the add-ons. Pull to try again.",
+  "addOnsFree": "Free",
+  "addOnsPerMonth": "{price} a month",
+  "@addOnsPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "addOnsCreditsIncluded": "{credits} credits a month included",
+  "@addOnsCreditsIncluded": {
+    "placeholders": {
+      "credits": {
+        "type": "String"
+      }
+    }
+  },
+  "addOnsTurnOn": "Turn on",
+  "addOnsTurnOff": "Turn off",
+  "addOnsOn": "On",
+  "addOnsSubscribe": "Subscribe",
+  "addOnsIncludedInPlan": "Included in your plan",
+  "addOnsEveryAccount": "Every account",
+  "addOnsPartOfPro": "Part of Pro",
+  "addOnsPartOfWorkforce": "Part of Workforce",
+  "addOnsSeePlans": "See plans",
+  "addOnsTurnedOn": "{name} is on.",
+  "@addOnsTurnedOn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "addOnsTurnedOff": "{name} is off.",
+  "@addOnsTurnedOff": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "addOnsActionFailed": "That didn't work. Try again in a moment.",
+  "addOnsNeedsSubscription": "{name} needs a subscription. You can subscribe on the web.",
+  "@addOnsNeedsSubscription": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsAddOns": "Add-ons",
+  "forcedUpdateTitle": "Update Hometown",
+  "forcedUpdateBody": "This version of the app no longer works. Update it to keep going.",
+  "forcedUpdateAction": "Update",
+  "assistantUnavailableTitle": "The assistant is off",
+  "assistantUnavailableBody": "This install has no assistant. You can still do this by hand.",
+  "featureLockedTitle": "Not included in your plan",
+  "featureLockedBody": "Open the Add-ons to see what turns this on.",
+  "featureLockedAction": "See add-ons",
+  "referJobCommission": "Your commission",
+  "referJobCommissionValue": "{percent}% of the job",
+  "@referJobCommissionValue": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "referJobCommissionHint": "The pro who takes the job pays you this once their invoice is paid.",
+  "referralInboxCommission": "Asks {percent}% of what you're paid",
+  "@referralInboxCommission": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "referralInboxNoCommission": "No commission",
+  "settlementsTitle": "Referral payments",
+  "settlementsYouOwe": "You owe {amount}",
+  "@settlementsYouOwe": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "settlementsOwedToYou": "You're owed {amount}",
+  "@settlementsOwedToYou": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "settlementsDue": "Due {date}",
+  "@settlementsDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "settlementsSettled": "Settled {date}",
+  "@settlementsSettled": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "settlementsPay": "Pay in the portal",
+  "settlementsOpenPortal": "Open in the portal",
+  "settingsProposeService": "Propose a service",
+  "settingsProposeServiceHint": "A service we don't price yet",
+  "settingsApiKey": "Personal API key",
+  "settingsApiKeyHint": "Create and revoke it in the portal",
+  "proposeServiceTitle": "Propose a service",
+  "proposeServiceIntro": "Tell us a service you offer that we don't price yet. We set its price for your area and email you when it's live.",
+  "proposeServiceLoadFailed": "We couldn't load the form. Check your connection and try again.",
+  "proposeServiceName": "Service name",
+  "proposeServiceNameHint": "Gutter guard install",
+  "proposeServiceNameRequired": "Name the service.",
+  "proposeServiceTrade": "Trade",
+  "proposeServiceTradeRequired": "Pick the trade it belongs to.",
+  "proposeServiceUnit": "Priced by",
+  "proposeServiceUnitJob": "The job",
+  "proposeServiceUnitHour": "The hour",
+  "proposeServiceUnitEach": "Each one",
+  "proposeServiceUnitRoom": "The room",
+  "proposeServiceUnitSqFt": "Square foot",
+  "proposeServiceUnitLinearFoot": "Linear foot",
+  "proposeServiceRegions": "Where",
+  "proposeServiceRegionsRequired": "Pick at least one place.",
+  "proposeServiceSend": "Send proposal",
+  "proposeServiceSent": "Sent. We'll email you when it's priced.",
+  "proposeServiceMine": "Your proposals",
+  "proposeServicePending": "In review",
+  "proposeServiceApproved": "Live",
+  "proposeServiceDeclined": "Not added",
+  "estimateEditLabor": "Edit labor",
+  "estimateEditMarkup": "Edit markup",
+  "estimateLaborAmount": "Labor total",
+  "estimateMarkupOnMaterials": "Markup on materials",
+  "estimateMarketRange": "Market range {range}",
+  "@estimateMarketRange": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "navStore": "Store",
+  "qaHowTo": "How To",
+  "homeHoldHint": "Hold any tool to arrange your home",
+  "homeEditTitle": "Arrange your home",
+  "homeEditHint": "Drag to change the order. New job and the store always stay.",
+  "homeEditAddBack": "Add back",
+  "homeEditRemove": "Take {name} off the home",
+  "@homeEditRemove": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeEditSaved": "Your home is saved",
+  "homeEditFailed": "Couldn't save your home. Check your connection and try again.",
+  "gateAddOnTitle": "Get it in the store",
+  "gateAddOnBody": "Buy this tool once and keep it, or get it with a plan.",
+  "gateAddOnCta": "Open the store",
+  "addOnsOnce": "{price} once",
+  "@addOnsOnce": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "addOnsAiPerMonth": "AI {price} a month",
+  "@addOnsAiPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "addOnsBuy": "Buy for {price}",
+  "@addOnsBuy": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "addOnsAddAi": "Add the AI",
+  "addOnsAiOn": "AI on",
+  "addOnsComingSoon": "Coming soon",
+  "addOnsOwned": "Paid once, yours to keep",
+  "addOnsCheckoutHint": "You pay on the Hometown website. Come back here when you're done.",
+  "textsOpen": "Open texts",
+  "textsPickTitle": "Which conversation is it?",
+  "textsPickHint": "Pick the conversation once and this button opens it from now on.",
+  "textsPickHintFor": "We couldn't match {name}'s number to a conversation. Pick it once and this button opens it from now on.",
+  "@textsPickHintFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "textsPickLikely": "Likely",
+  "textsPickAll": "All texts",
+  "textsPickNew": "Start a new text"
+}

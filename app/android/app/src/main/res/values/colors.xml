@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand teal — tints the notification's small icon + accent. -->
+    <color name="notification_color">#0F766E</color>
+</resources>

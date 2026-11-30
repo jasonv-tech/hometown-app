@@ -1,0 +1,34 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  errors:
+    invalid_annotation_target: ignore
+  exclude:
+    - '**/*.g.dart'
+    - '**/*.freezed.dart'
+    - '**/*.gen.dart'
+    - 'lib/core/l10n/generated/**'
+    - 'lib/firebase_options.dart'
+
+linter:
+  rules:
+    public_member_api_docs: false
+    lines_longer_than_80_chars: false
+    flutter_style_todos: true
+    prefer_single_quotes: true
+    sort_constructors_first: true
+    sort_unnamed_constructors_first: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    # Cascades inside Drift table definitions read better without this.
+    cascade_invocations: false
+    # A few token/style builders read clearer with positional booleans.
+    avoid_positional_boolean_parameters: false
+    # Dependencies are grouped by purpose with comments, not alphabetized.
+    sort_pub_dependencies: false
+    # Riverpod provider types are obvious from the StreamProvider RHS; the
+    # generated family types aren't publicly nameable, so don't force them.
+    specify_nonobvious_property_types: false
+    # False positives on files with a top-level @pragma('vm:entry-point')
+    # background handler (FCM): the analyzer treats them as executables.
+    unreachable_from_main: false

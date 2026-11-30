@@ -1,0 +1,74 @@
+# These are some examples of commonly ignored file patterns.
+# You should customize this list as applicable to your project.
+# Learn more about .gitignore:
+#     https://www.atlassian.com/git/tutorials/saving-changes/gitignore
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+
+# Node artifact files
+node_modules/
+dist/
+
+# Compiled Java class files
+*.class
+
+# Compiled Python bytecode
+*.py[cod]
+
+# Log files
+*.log
+
+# Package files
+*.jar
+
+# Maven
+target/
+
+# Unit test reports
+TEST*.xml
+
+# Applications
+*.app
+*.exe
+*.war
+
+# Large media files
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
+
+# Flutter (when the app/ folder is initialized)
+app/.dart_tool/
+app/.flutter-plugins-dependencies
+app/build/
+app/.packages
+app/ios/Pods/
+app/android/.gradle/
+app/android/local.properties
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# QA / device screenshots + generated marketing material (heavy, not shippable).
+# Working artifacts captured on-device, not app sources. (app/assets/** IS shipped.)
+qa/
+store_assets/
+app/tool/store_preview.png
+Modelfile.gemma-libre
+
+# Auditoria julio 2026 (artefactos, no versionar)
+.audit-julio2026/
+
+# Session artefacts from the Playwright MCP browser — never source.
+.playwright-mcp/
+
+# FVM pins the Flutter version; the SDK symlink itself is local.
+.fvm/
